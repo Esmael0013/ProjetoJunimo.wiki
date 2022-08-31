@@ -15,5 +15,7 @@ Você deverá se atentar se a tela do jogo está selecionada pois se não tiver 
 -Tem 3 níveis que podem ser jogados <br/>
 -Caso não consiga passar pela pergunta “Vamos começar” deverá escrever “Sim” para poder continuar…<br/>
 
+****Para se movimentar utilize W,A,S,D no teclado...****
+
 
 
